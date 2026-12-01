@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Lucca Noronha Carvalho. Applied AI: LLM agents and document pipelines in production.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0a14"/>
+      <stop offset="1" stop-color="#120f24"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.85" cy="0.15" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.7" cy="1" r="0.55">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glowA)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glowB)"/>
+  <g stroke="url(#acc)" stroke-width="1.5" fill="none" opacity="0.55">
+    <path d="M820 70 H930 V120 H1040"/>
+    <path d="M820 150 H930 V120"/>
+    <path d="M930 120 V200 H1010"/>
+    <path d="M1040 120 H1110 V230"/>
+    <path d="M1010 200 V245 H1110"/>
+  </g>
+  <g fill="#0b0a14" stroke="url(#acc)" stroke-width="2">
+    <circle cx="820" cy="70" r="7"/>
+    <circle cx="820" cy="150" r="7"/>
+    <circle cx="930" cy="120" r="9"/>
+    <circle cx="1040" cy="120" r="7"/>
+    <circle cx="1010" cy="200" r="7"/>
+    <circle cx="1110" cy="238" r="9"/>
+  </g>
+  <circle cx="930" cy="120" r="3.5" fill="#22d3ee"/>
+  <circle cx="1110" cy="238" r="3.5" fill="#8b5cf6"/>
+  <rect x="64" y="84" width="56" height="5" rx="2.5" fill="url(#acc)"/>
+  <text x="64" y="150" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="700" fill="#f5f3ff" letter-spacing="-0.5">Lucca Noronha Carvalho</text>
+  <text x="64" y="194" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" fill="#c4b5fd">Applied AI · LLM agents and document pipelines in production</text>
+  <text x="64" y="238" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#67e8f9">evals before release · model reads, code computes · human handoff</text>
+</svg>
