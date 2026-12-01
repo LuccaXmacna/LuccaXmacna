@@ -29,7 +29,7 @@ Nodes that run Claude Agent SDK and Codex agents in an isolated executor, with J
 
 ## Stack
 
-| | |
+| Area | What I use |
 |---|---|
 | **LLM & agents** | tool calling, structured outputs (JSON Schema, Zod), RAG on PostgreSQL/pgvector, n8n, Claude Agent SDK, vision OCR |
 | **Evals & security** | base-vs-candidate evals with LLM judge and human labels, agent regression tests, CI release guards, prompt-injection testing |
